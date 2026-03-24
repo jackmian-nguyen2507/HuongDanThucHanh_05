@@ -1,0 +1,102 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\AGU\\Third_Year\\LTQL\\Thuchanh\\QuanLyBanHang\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AAC772BC-9EA0-42CE-A7CC-8AFB340D0E8E}|QuanLyBanHang\\QuanLyBanHang.csproj|d:\\agu\\third_year\\ltql\\thuchanh\\quanlybanhang\\quanlybanhang\\forms\\frmhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAC772BC-9EA0-42CE-A7CC-8AFB340D0E8E}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\forms\\frmhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAC772BC-9EA0-42CE-A7CC-8AFB340D0E8E}|QuanLyBanHang\\QuanLyBanHang.csproj|D:\\AGU\\Third_Year\\LTQL\\Thuchanh\\QuanLyBanHang\\quanlybanhang\\forms\\frmhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AAC772BC-9EA0-42CE-A7CC-8AFB340D0E8E}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\forms\\frmhoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAC772BC-9EA0-42CE-A7CC-8AFB340D0E8E}|QuanLyBanHang\\QuanLyBanHang.csproj|d:\\agu\\third_year\\ltql\\thuchanh\\quanlybanhang\\quanlybanhang\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAC772BC-9EA0-42CE-A7CC-8AFB340D0E8E}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAC772BC-9EA0-42CE-A7CC-8AFB340D0E8E}|QuanLyBanHang\\QuanLyBanHang.csproj|d:\\agu\\third_year\\ltql\\thuchanh\\quanlybanhang\\quanlybanhang\\forms\\frmnhanhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AAC772BC-9EA0-42CE-A7CC-8AFB340D0E8E}|QuanLyBanHang\\QuanLyBanHang.csproj|solutionrelative:quanlybanhang\\forms\\frmnhanhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmNhanhVien.cs [Design]",
+              "DocumentMoniker": "D:\\AGU\\Third_Year\\LTQL\\Thuchanh\\QuanLyBanHang\\QuanLyBanHang\\Forms\\frmNhanhVien.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\Forms\\frmNhanhVien.cs",
+              "ToolTip": "D:\\AGU\\Third_Year\\LTQL\\Thuchanh\\QuanLyBanHang\\QuanLyBanHang\\Forms\\frmNhanhVien.cs [Design]",
+              "RelativeToolTip": "QuanLyBanHang\\Forms\\frmNhanhVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T12:24:29.697Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\AGU\\Third_Year\\LTQL\\Thuchanh\\QuanLyBanHang\\QuanLyBanHang\\Program.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\Program.cs",
+              "ToolTip": "D:\\AGU\\Third_Year\\LTQL\\Thuchanh\\QuanLyBanHang\\QuanLyBanHang\\Program.cs",
+              "RelativeToolTip": "QuanLyBanHang\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T08:45:49.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmHoaDon.cs",
+              "DocumentMoniker": "D:\\AGU\\Third_Year\\LTQL\\Thuchanh\\QuanLyBanHang\\QuanLyBanHang\\Forms\\frmHoaDon.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\Forms\\frmHoaDon.cs",
+              "ToolTip": "D:\\AGU\\Third_Year\\LTQL\\Thuchanh\\QuanLyBanHang\\QuanLyBanHang\\Forms\\frmHoaDon.cs*",
+              "RelativeToolTip": "QuanLyBanHang\\Forms\\frmHoaDon.cs*",
+              "ViewState": "AgIAAD0BAAAAAAAAAAAAAE4BAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T08:29:04.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmHoaDon.cs [Design]",
+              "DocumentMoniker": "D:\\AGU\\Third_Year\\LTQL\\Thuchanh\\QuanLyBanHang\\QuanLyBanHang\\Forms\\frmHoaDon.cs",
+              "RelativeDocumentMoniker": "QuanLyBanHang\\Forms\\frmHoaDon.cs",
+              "ToolTip": "D:\\AGU\\Third_Year\\LTQL\\Thuchanh\\QuanLyBanHang\\QuanLyBanHang\\Forms\\frmHoaDon.cs [Design]*",
+              "RelativeToolTip": "QuanLyBanHang\\Forms\\frmHoaDon.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T08:27:14.554Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
